@@ -24,17 +24,16 @@ The domain isn't a dataset to me — it's where I work.
 
 **Research**
 
-Effects of light quality and intensity on growth and glucosinolate
-accumulation in *in vitro* wasabi *(in progress)*
+Effects of light quality and intensity on growth and glucosinolate accumulation in *in vitro* wasabi *(in progress)*
 
 **Background**
 
-B.S. in Horticultural Science · Chungnam National University *(final year)*
+B.S. in Horticultural Science · Chungnam National University *(final year)*<br>
 Incoming M.S. in Smart Farm Science · Kyung Hee University
 
 **Recognition**
 
-President's Award, Korea Institute of Science and Technology Information (KISTI)
+President's Award, Korea Institute of Science and Technology Information (KISTI)<br>
 3rd Place, Chungnam National University Hackathon
 
 **Tools**
