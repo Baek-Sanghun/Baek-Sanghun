@@ -11,7 +11,7 @@
 
 I study how growing environments shape crop growth and quality, and build tools to understand and manage those environments.
 
-**Incoming M.S. student in Smart Farm Science, Kyung Hee University**  
+**M.S. student in Smart Farm Science, Kyung Hee University**  
 **B.S. candidate in Horticulture, Chungnam National University** · Expected February 2027  
 Double major: Entrepreneurship in Fruit Vegetables and Specialty Crops
 
